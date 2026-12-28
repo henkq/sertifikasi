@@ -1,0 +1,6 @@
+{
+  "name": "Sertika — Monitoring Sertifikasi & SK Unit",
+  "description": "Aplikasi monitoring sertifikasi keahlian karyawan, masa berlaku, dan kepatuhan SK organ pengelola unit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
